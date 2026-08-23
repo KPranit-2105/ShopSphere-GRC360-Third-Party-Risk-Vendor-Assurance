@@ -25,7 +25,7 @@ This repository contains a complete, end-to-end **TPRM Operating Model**, anchor
 ## 📊 Program Scale at a Glance
 
 <p align="center">
-  <img src="assets_shopsphere/program_scale.svg" alt="ShopSphere TPRM Program Scale Overview" width="950">
+  <img src="shopsphere/program_scale.svg" alt="ShopSphere TPRM Program Scale Overview" width="950">
 </p>
 
 | Component | Count |
@@ -47,7 +47,7 @@ This repository contains a complete, end-to-end **TPRM Operating Model**, anchor
 The cornerstone of this project: **PayGateway Global Pvt. Ltd.** (`VEND-001`), a **Tier 1 Critical Payment Gateway** processing **₹1,200 Crore/year (45% of total sales volume)**, refused to provide its SOC 2 Type II report citing internal confidentiality policy.
 
 <p align="center">
-  <img src="assets_shopsphere/case_study_flow.svg" alt="Central Case Study Flow — PayGateway SOC 2 Refusal" width="750">
+  <img src="shopsphere/case_study_flow.svg" alt="Central Case Study Flow — PayGateway SOC 2 Refusal" width="750">
 </p>
 
 | Step | What Was Done |
@@ -64,7 +64,7 @@ This is the deliverable that shows judgment under ambiguity — not a rubber-sta
 ## 🏗️ Vendor Criticality Matrix
 
 <p align="center">
-  <img src="assets_shopsphere/vendor_tiers.svg" alt="Vendor Criticality Matrix by Tier" width="750">
+  <img src="shopsphere/vendor_tiers.svg" alt="Vendor Criticality Matrix by Tier" width="750">
 </p>
 
 All 100 profiled vendors are tiered by data sensitivity, access level, and business dependency — this tiering is what determines the depth of due diligence, review cadence, and contractual requirements each vendor is subject to.
@@ -133,11 +133,7 @@ ShopSphere-TPRM-GRC-Project/
 │   ├── Evidence_Validation_Methodology.md      # SOC 2 & ISO Verification Checklists
 │   ├── Risk_Acceptance_Methodology.md          # Approval Thresholds & Governance
 │   └── Continuous_Monitoring_Methodology.md    # Monitoring Indicators & Reassessments
-└── 14_Interview_Preparation/
-    ├── Project_Explanation.md                  # 30s, 1m, 3m, 5m Elevator Pitches
-    ├── SOC2_Refusal_Case.md                    # Central Case Study Deep-Dive
-    ├── Interview_Questions.md                  # 100 GRC & TPRM Interview Q&As
-    └── STAR_Stories.md                         # 10 STAR Interview Stories
+└  
 ```
 
 ---
@@ -145,7 +141,7 @@ ShopSphere-TPRM-GRC-Project/
 ## ⚙️ ServiceNow GRC Implementation Mapping
 
 <p align="center">
-  <img src="assets_shopsphere/servicenow_mapping.svg" alt="ServiceNow GRC TPRM Implementation Mapping" width="950">
+  <img src="shopsphere/servicenow_mapping.svg" alt="ServiceNow GRC TPRM Implementation Mapping" width="950">
 </p>
 
 | TPRM Concept | ServiceNow Table | Functional Role |
